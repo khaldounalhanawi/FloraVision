@@ -1,0 +1,35 @@
+# Environments and secrets
+.venv/
+.uv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Keras Tuner search results (recreated by notebooks/03_hyperband_tuning.ipynb)
+tuner/
+
+# Trained models: only the final model is committed, the rest is rebuilt with `floravision-train`
+models/*
+!models/.gitkeep
+!models/dense_head.keras
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

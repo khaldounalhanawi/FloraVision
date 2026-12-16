@@ -1,0 +1,4 @@
+model,file,validation_accuracy,test_accuracy
+Dense head,dense_head.keras,0.8666666666666667,0.9333333333333333
+Hyperband-tuned,tuned_model.keras,0.8666666666666667,0.9333333333333333
+Dense head + augmentation,augmented_model.keras,0.75,0.9
