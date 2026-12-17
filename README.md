@@ -1,3 +1,5 @@
+> 📊 **For presentation format, please [click here](presentation.pdf).**
+
 # 🌷 FloraVision
 
 **Classify photos of roses, sunflowers and tulips with transfer learning, from only 100 training photos per flower.**
